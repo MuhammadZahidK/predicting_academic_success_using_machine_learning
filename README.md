@@ -7,7 +7,7 @@
 | **Primary** | MUHAMMAD ZAHID | `F22BINFT1M01037` | Predicting Academic Success Using Machine Learning Algorithms in Higher Education |
 | Secondary | — | — | — |
 
-Section: Fall 2025 BSIT (7th semester) FYP cohort.
+Section: Spring 2026 BSIT (7th semester) FYP cohort.
 
 
 Translated from chapter 03 of *Advanced Learning Analytics Methods: AI,
