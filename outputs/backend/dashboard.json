@@ -1,0 +1,916 @@
+{
+  "project": {
+    "title": "Book-2 Ch03 Predicting Student Performance",
+    "source_chapter": "book2 ch03-prediction",
+    "generated_at": "2026-06-03 17:36:25"
+  },
+  "overview": {
+    "rows": 285,
+    "features": 11,
+    "target": "Final_Grade",
+    "r2": 0.286794002913052,
+    "rmse": 7.658387389700587,
+    "mae": 6.269288245614091,
+    "n_train": 228,
+    "n_test": 57
+  },
+  "metrics": {
+    "r2": 0.286794002913052,
+    "rmse": 7.658387389700587,
+    "mae": 6.269288245614091,
+    "n_train": 228,
+    "n_test": 57
+  },
+  "feature_importance": [
+    {
+      "feature": "Freq_Forum_Contribute",
+      "importance": 0.35627
+    },
+    {
+      "feature": "Regularity_Forum_Contribute",
+      "importance": 0.10952
+    },
+    {
+      "feature": "Regularity_Course_View",
+      "importance": 0.10762
+    },
+    {
+      "feature": "Session_Count",
+      "importance": 0.10148
+    },
+    {
+      "feature": "Freq_Lecture_View",
+      "importance": 0.06223
+    },
+    {
+      "feature": "Regularity_Lecture_View",
+      "importance": 0.0555
+    },
+    {
+      "feature": "Freq_Forum_Consume",
+      "importance": 0.05108
+    },
+    {
+      "feature": "Regularity_Forum_Consume",
+      "importance": 0.04499
+    },
+    {
+      "feature": "Total_Duration",
+      "importance": 0.04483
+    },
+    {
+      "feature": "Freq_Course_View",
+      "importance": 0.04092
+    },
+    {
+      "feature": "Active_Days",
+      "importance": 0.02557
+    }
+  ],
+  "students": [
+    {
+      "row": 0,
+      "actual_grade": 88.84,
+      "predicted_grade": 82.39,
+      "residual": 6.45
+    },
+    {
+      "row": 1,
+      "actual_grade": 56.17,
+      "predicted_grade": 59.02,
+      "residual": -2.85
+    },
+    {
+      "row": 2,
+      "actual_grade": 60.88,
+      "predicted_grade": 62.99,
+      "residual": -2.11
+    },
+    {
+      "row": 3,
+      "actual_grade": 64.63,
+      "predicted_grade": 62.47,
+      "residual": 2.16
+    },
+    {
+      "row": 4,
+      "actual_grade": 61.17,
+      "predicted_grade": 61.7,
+      "residual": -0.53
+    },
+    {
+      "row": 5,
+      "actual_grade": 75.79,
+      "predicted_grade": 74.57,
+      "residual": 1.22
+    },
+    {
+      "row": 6,
+      "actual_grade": 63.91,
+      "predicted_grade": 69.94,
+      "residual": -6.03
+    },
+    {
+      "row": 7,
+      "actual_grade": 72.03,
+      "predicted_grade": 72.43,
+      "residual": -0.4
+    },
+    {
+      "row": 8,
+      "actual_grade": 68.66,
+      "predicted_grade": 68.01,
+      "residual": 0.65
+    },
+    {
+      "row": 9,
+      "actual_grade": 66.72,
+      "predicted_grade": 66.26,
+      "residual": 0.46
+    },
+    {
+      "row": 10,
+      "actual_grade": 72.61,
+      "predicted_grade": 72.74,
+      "residual": -0.13
+    },
+    {
+      "row": 11,
+      "actual_grade": 70.62,
+      "predicted_grade": 70.09,
+      "residual": 0.53
+    },
+    {
+      "row": 12,
+      "actual_grade": 64.9,
+      "predicted_grade": 64.65,
+      "residual": 0.25
+    },
+    {
+      "row": 13,
+      "actual_grade": 55.22,
+      "predicted_grade": 59.56,
+      "residual": -4.34
+    },
+    {
+      "row": 14,
+      "actual_grade": 64.47,
+      "predicted_grade": 67.73,
+      "residual": -3.26
+    },
+    {
+      "row": 15,
+      "actual_grade": 77.79,
+      "predicted_grade": 72.59,
+      "residual": 5.2
+    },
+    {
+      "row": 16,
+      "actual_grade": 65.78,
+      "predicted_grade": 65.9,
+      "residual": -0.12
+    },
+    {
+      "row": 17,
+      "actual_grade": 77.23,
+      "predicted_grade": 73.88,
+      "residual": 3.35
+    },
+    {
+      "row": 18,
+      "actual_grade": 67.35,
+      "predicted_grade": 69.96,
+      "residual": -2.61
+    },
+    {
+      "row": 19,
+      "actual_grade": 70.66,
+      "predicted_grade": 70.05,
+      "residual": 0.61
+    },
+    {
+      "row": 20,
+      "actual_grade": 64.04,
+      "predicted_grade": 60.48,
+      "residual": 3.56
+    },
+    {
+      "row": 21,
+      "actual_grade": 76.58,
+      "predicted_grade": 76.69,
+      "residual": -0.11
+    },
+    {
+      "row": 22,
+      "actual_grade": 73.84,
+      "predicted_grade": 70.75,
+      "residual": 3.09
+    },
+    {
+      "row": 23,
+      "actual_grade": 60.46,
+      "predicted_grade": 61.97,
+      "residual": -1.51
+    },
+    {
+      "row": 24,
+      "actual_grade": 81.15,
+      "predicted_grade": 78.9,
+      "residual": 2.25
+    },
+    {
+      "row": 25,
+      "actual_grade": 70.72,
+      "predicted_grade": 72.35,
+      "residual": -1.63
+    },
+    {
+      "row": 26,
+      "actual_grade": 77.61,
+      "predicted_grade": 68.46,
+      "residual": 9.15
+    },
+    {
+      "row": 27,
+      "actual_grade": 67.73,
+      "predicted_grade": 66.21,
+      "residual": 1.52
+    },
+    {
+      "row": 28,
+      "actual_grade": 54.67,
+      "predicted_grade": 60.88,
+      "residual": -6.21
+    },
+    {
+      "row": 29,
+      "actual_grade": 64.94,
+      "predicted_grade": 64.71,
+      "residual": 0.23
+    },
+    {
+      "row": 30,
+      "actual_grade": 71.75,
+      "predicted_grade": 73.35,
+      "residual": -1.6
+    },
+    {
+      "row": 31,
+      "actual_grade": 74.73,
+      "predicted_grade": 64.28,
+      "residual": 10.45
+    },
+    {
+      "row": 32,
+      "actual_grade": 70.27,
+      "predicted_grade": 70.56,
+      "residual": -0.29
+    },
+    {
+      "row": 33,
+      "actual_grade": 77.67,
+      "predicted_grade": 77.09,
+      "residual": 0.58
+    },
+    {
+      "row": 34,
+      "actual_grade": 57.79,
+      "predicted_grade": 59.53,
+      "residual": -1.74
+    },
+    {
+      "row": 35,
+      "actual_grade": 75.87,
+      "predicted_grade": 74.65,
+      "residual": 1.22
+    },
+    {
+      "row": 36,
+      "actual_grade": 81.04,
+      "predicted_grade": 80.21,
+      "residual": 0.83
+    },
+    {
+      "row": 37,
+      "actual_grade": 44.73,
+      "predicted_grade": 52.44,
+      "residual": -7.71
+    },
+    {
+      "row": 38,
+      "actual_grade": 60.35,
+      "predicted_grade": 60.66,
+      "residual": -0.31
+    },
+    {
+      "row": 39,
+      "actual_grade": 75.82,
+      "predicted_grade": 74.08,
+      "residual": 1.74
+    },
+    {
+      "row": 40,
+      "actual_grade": 72.1,
+      "predicted_grade": 72.4,
+      "residual": -0.3
+    },
+    {
+      "row": 41,
+      "actual_grade": 55.66,
+      "predicted_grade": 71.76,
+      "residual": -16.1
+    },
+    {
+      "row": 42,
+      "actual_grade": 83.09,
+      "predicted_grade": 70.94,
+      "residual": 12.15
+    },
+    {
+      "row": 43,
+      "actual_grade": 61.31,
+      "predicted_grade": 61.85,
+      "residual": -0.54
+    },
+    {
+      "row": 44,
+      "actual_grade": 81.44,
+      "predicted_grade": 80.8,
+      "residual": 0.64
+    },
+    {
+      "row": 45,
+      "actual_grade": 62.88,
+      "predicted_grade": 67.05,
+      "residual": -4.17
+    },
+    {
+      "row": 46,
+      "actual_grade": 65.58,
+      "predicted_grade": 65.56,
+      "residual": 0.02
+    },
+    {
+      "row": 47,
+      "actual_grade": 56.42,
+      "predicted_grade": 55.22,
+      "residual": 1.2
+    },
+    {
+      "row": 48,
+      "actual_grade": 62.15,
+      "predicted_grade": 62.85,
+      "residual": -0.7
+    },
+    {
+      "row": 49,
+      "actual_grade": 71.15,
+      "predicted_grade": 74.61,
+      "residual": -3.46
+    },
+    {
+      "row": 50,
+      "actual_grade": 76.76,
+      "predicted_grade": 75.62,
+      "residual": 1.14
+    },
+    {
+      "row": 51,
+      "actual_grade": 60.46,
+      "predicted_grade": 61.39,
+      "residual": -0.93
+    },
+    {
+      "row": 52,
+      "actual_grade": 86.57,
+      "predicted_grade": 80.15,
+      "residual": 6.42
+    },
+    {
+      "row": 53,
+      "actual_grade": 74.54,
+      "predicted_grade": 72.59,
+      "residual": 1.95
+    },
+    {
+      "row": 54,
+      "actual_grade": 64.94,
+      "predicted_grade": 64.63,
+      "residual": 0.31
+    },
+    {
+      "row": 55,
+      "actual_grade": 90.89,
+      "predicted_grade": 85.65,
+      "residual": 5.24
+    },
+    {
+      "row": 56,
+      "actual_grade": 57.96,
+      "predicted_grade": 58.19,
+      "residual": -0.23
+    },
+    {
+      "row": 57,
+      "actual_grade": 71.89,
+      "predicted_grade": 69.92,
+      "residual": 1.97
+    },
+    {
+      "row": 58,
+      "actual_grade": 75.82,
+      "predicted_grade": 74.6,
+      "residual": 1.22
+    },
+    {
+      "row": 59,
+      "actual_grade": 56.54,
+      "predicted_grade": 58.7,
+      "residual": -2.16
+    },
+    {
+      "row": 60,
+      "actual_grade": 60.09,
+      "predicted_grade": 65.93,
+      "residual": -5.84
+    },
+    {
+      "row": 61,
+      "actual_grade": 74.97,
+      "predicted_grade": 74.67,
+      "residual": 0.3
+    },
+    {
+      "row": 62,
+      "actual_grade": 65.36,
+      "predicted_grade": 67.97,
+      "residual": -2.61
+    },
+    {
+      "row": 63,
+      "actual_grade": 59.84,
+      "predicted_grade": 60.75,
+      "residual": -0.91
+    },
+    {
+      "row": 64,
+      "actual_grade": 53.2,
+      "predicted_grade": 54.42,
+      "residual": -1.22
+    },
+    {
+      "row": 65,
+      "actual_grade": 73.93,
+      "predicted_grade": 75.48,
+      "residual": -1.55
+    },
+    {
+      "row": 66,
+      "actual_grade": 84.55,
+      "predicted_grade": 79.47,
+      "residual": 5.08
+    },
+    {
+      "row": 67,
+      "actual_grade": 60.09,
+      "predicted_grade": 61.17,
+      "residual": -1.08
+    },
+    {
+      "row": 68,
+      "actual_grade": 67.37,
+      "predicted_grade": 65.91,
+      "residual": 1.46
+    },
+    {
+      "row": 69,
+      "actual_grade": 62.03,
+      "predicted_grade": 63.23,
+      "residual": -1.2
+    },
+    {
+      "row": 70,
+      "actual_grade": 64.11,
+      "predicted_grade": 63.83,
+      "residual": 0.28
+    },
+    {
+      "row": 71,
+      "actual_grade": 80.81,
+      "predicted_grade": 77.51,
+      "residual": 3.3
+    },
+    {
+      "row": 72,
+      "actual_grade": 60.07,
+      "predicted_grade": 62.24,
+      "residual": -2.17
+    },
+    {
+      "row": 73,
+      "actual_grade": 67.31,
+      "predicted_grade": 66.71,
+      "residual": 0.6
+    },
+    {
+      "row": 74,
+      "actual_grade": 51.99,
+      "predicted_grade": 53.85,
+      "residual": -1.86
+    },
+    {
+      "row": 75,
+      "actual_grade": 65.78,
+      "predicted_grade": 68.33,
+      "residual": -2.55
+    },
+    {
+      "row": 76,
+      "actual_grade": 54.39,
+      "predicted_grade": 55.3,
+      "residual": -0.91
+    },
+    {
+      "row": 77,
+      "actual_grade": 64.94,
+      "predicted_grade": 62.77,
+      "residual": 2.17
+    },
+    {
+      "row": 78,
+      "actual_grade": 81.44,
+      "predicted_grade": 80.26,
+      "residual": 1.18
+    },
+    {
+      "row": 79,
+      "actual_grade": 83.44,
+      "predicted_grade": 72.89,
+      "residual": 10.55
+    },
+    {
+      "row": 80,
+      "actual_grade": 78.19,
+      "predicted_grade": 76.57,
+      "residual": 1.62
+    },
+    {
+      "row": 81,
+      "actual_grade": 70.92,
+      "predicted_grade": 72.96,
+      "residual": -2.04
+    },
+    {
+      "row": 82,
+      "actual_grade": 78.19,
+      "predicted_grade": 78.62,
+      "residual": -0.43
+    },
+    {
+      "row": 83,
+      "actual_grade": 57.91,
+      "predicted_grade": 57.86,
+      "residual": 0.05
+    },
+    {
+      "row": 84,
+      "actual_grade": 53.15,
+      "predicted_grade": 53.99,
+      "residual": -0.84
+    },
+    {
+      "row": 85,
+      "actual_grade": 52.19,
+      "predicted_grade": 60.99,
+      "residual": -8.8
+    },
+    {
+      "row": 86,
+      "actual_grade": 70.31,
+      "predicted_grade": 69.75,
+      "residual": 0.56
+    },
+    {
+      "row": 87,
+      "actual_grade": 74.83,
+      "predicted_grade": 73.76,
+      "residual": 1.07
+    },
+    {
+      "row": 88,
+      "actual_grade": 80.13,
+      "predicted_grade": 77.32,
+      "residual": 2.81
+    },
+    {
+      "row": 89,
+      "actual_grade": 76.32,
+      "predicted_grade": 73.64,
+      "residual": 2.68
+    },
+    {
+      "row": 90,
+      "actual_grade": 75.45,
+      "predicted_grade": 74.94,
+      "residual": 0.51
+    },
+    {
+      "row": 91,
+      "actual_grade": 59.84,
+      "predicted_grade": 72.08,
+      "residual": -12.24
+    },
+    {
+      "row": 92,
+      "actual_grade": 82.39,
+      "predicted_grade": 74.82,
+      "residual": 7.57
+    },
+    {
+      "row": 93,
+      "actual_grade": 74.83,
+      "predicted_grade": 74.3,
+      "residual": 0.53
+    },
+    {
+      "row": 94,
+      "actual_grade": 65.94,
+      "predicted_grade": 70.2,
+      "residual": -4.26
+    },
+    {
+      "row": 95,
+      "actual_grade": 85.77,
+      "predicted_grade": 82.12,
+      "residual": 3.65
+    },
+    {
+      "row": 96,
+      "actual_grade": 82.39,
+      "predicted_grade": 77.5,
+      "residual": 4.89
+    },
+    {
+      "row": 97,
+      "actual_grade": 50.24,
+      "predicted_grade": 54.39,
+      "residual": -4.15
+    },
+    {
+      "row": 98,
+      "actual_grade": 72.0,
+      "predicted_grade": 71.96,
+      "residual": 0.04
+    },
+    {
+      "row": 99,
+      "actual_grade": 60.55,
+      "predicted_grade": 63.44,
+      "residual": -2.89
+    },
+    {
+      "row": 100,
+      "actual_grade": 63.53,
+      "predicted_grade": 63.0,
+      "residual": 0.53
+    },
+    {
+      "row": 101,
+      "actual_grade": 69.05,
+      "predicted_grade": 68.7,
+      "residual": 0.35
+    },
+    {
+      "row": 102,
+      "actual_grade": 85.91,
+      "predicted_grade": 82.87,
+      "residual": 3.04
+    },
+    {
+      "row": 103,
+      "actual_grade": 83.09,
+      "predicted_grade": 71.82,
+      "residual": 11.27
+    },
+    {
+      "row": 104,
+      "actual_grade": 69.09,
+      "predicted_grade": 72.26,
+      "residual": -3.17
+    },
+    {
+      "row": 105,
+      "actual_grade": 63.44,
+      "predicted_grade": 65.63,
+      "residual": -2.19
+    },
+    {
+      "row": 106,
+      "actual_grade": 81.44,
+      "predicted_grade": 81.15,
+      "residual": 0.29
+    },
+    {
+      "row": 107,
+      "actual_grade": 77.73,
+      "predicted_grade": 77.45,
+      "residual": 0.28
+    },
+    {
+      "row": 108,
+      "actual_grade": 62.94,
+      "predicted_grade": 60.24,
+      "residual": 2.7
+    },
+    {
+      "row": 109,
+      "actual_grade": 74.46,
+      "predicted_grade": 73.97,
+      "residual": 0.49
+    },
+    {
+      "row": 110,
+      "actual_grade": 54.92,
+      "predicted_grade": 60.12,
+      "residual": -5.2
+    },
+    {
+      "row": 111,
+      "actual_grade": 74.19,
+      "predicted_grade": 72.56,
+      "residual": 1.63
+    },
+    {
+      "row": 112,
+      "actual_grade": 55.09,
+      "predicted_grade": 57.98,
+      "residual": -2.89
+    },
+    {
+      "row": 113,
+      "actual_grade": 64.24,
+      "predicted_grade": 64.63,
+      "residual": -0.39
+    },
+    {
+      "row": 114,
+      "actual_grade": 63.12,
+      "predicted_grade": 64.13,
+      "residual": -1.01
+    },
+    {
+      "row": 115,
+      "actual_grade": 79.53,
+      "predicted_grade": 77.41,
+      "residual": 2.12
+    },
+    {
+      "row": 116,
+      "actual_grade": 50.04,
+      "predicted_grade": 52.31,
+      "residual": -2.27
+    },
+    {
+      "row": 117,
+      "actual_grade": 55.46,
+      "predicted_grade": 54.82,
+      "residual": 0.64
+    },
+    {
+      "row": 118,
+      "actual_grade": 73.43,
+      "predicted_grade": 73.4,
+      "residual": 0.03
+    },
+    {
+      "row": 119,
+      "actual_grade": 61.63,
+      "predicted_grade": 62.99,
+      "residual": -1.36
+    }
+  ],
+  "manual_demo": {
+    "input_type": "tabular",
+    "feature_order": [
+      "Freq_Course_View",
+      "Freq_Lecture_View",
+      "Freq_Forum_Consume",
+      "Freq_Forum_Contribute",
+      "Regularity_Course_View",
+      "Regularity_Lecture_View",
+      "Regularity_Forum_Consume",
+      "Regularity_Forum_Contribute",
+      "Session_Count",
+      "Total_Duration",
+      "Active_Days"
+    ],
+    "field_schema": [
+      {
+        "name": "Freq_Course_View",
+        "label": "Freq Course View",
+        "default": 222.0,
+        "min": 51.0,
+        "max": 356.0,
+        "step": 1,
+        "description": "Observed range: 51.00 to 356.00"
+      },
+      {
+        "name": "Freq_Lecture_View",
+        "label": "Freq Lecture View",
+        "default": 202.0,
+        "min": 32.0,
+        "max": 346.0,
+        "step": 1,
+        "description": "Observed range: 32.00 to 346.00"
+      },
+      {
+        "name": "Freq_Forum_Consume",
+        "label": "Freq Forum Consume",
+        "default": 589.0,
+        "min": 84.0,
+        "max": 991.0,
+        "step": 1,
+        "description": "Observed range: 84.00 to 991.00"
+      },
+      {
+        "name": "Freq_Forum_Contribute",
+        "label": "Freq Forum Contribute",
+        "default": 175.0,
+        "min": 17.0,
+        "max": 347.0,
+        "step": 1,
+        "description": "Observed range: 17.00 to 347.00"
+      },
+      {
+        "name": "Regularity_Course_View",
+        "label": "Regularity Course View",
+        "default": 0.52,
+        "min": 0.15,
+        "max": 0.9,
+        "step": 0.01,
+        "description": "Observed range: 0.15 to 0.90"
+      },
+      {
+        "name": "Regularity_Lecture_View",
+        "label": "Regularity Lecture View",
+        "default": 0.49,
+        "min": 0.07,
+        "max": 0.8,
+        "step": 0.01,
+        "description": "Observed range: 0.07 to 0.80"
+      },
+      {
+        "name": "Regularity_Forum_Consume",
+        "label": "Regularity Forum Consume",
+        "default": 0.5,
+        "min": 0.13,
+        "max": 0.95,
+        "step": 0.01,
+        "description": "Observed range: 0.13 to 0.95"
+      },
+      {
+        "name": "Regularity_Forum_Contribute",
+        "label": "Regularity Forum Contribute",
+        "default": 0.47,
+        "min": 0.03,
+        "max": 0.9,
+        "step": 0.01,
+        "description": "Observed range: 0.03 to 0.90"
+      },
+      {
+        "name": "Session_Count",
+        "label": "Session Count",
+        "default": 191.0,
+        "min": 53.0,
+        "max": 306.0,
+        "step": 1,
+        "description": "Observed range: 53.00 to 306.00"
+      },
+      {
+        "name": "Total_Duration",
+        "label": "Total Duration",
+        "default": 83667.0,
+        "min": 25055.0,
+        "max": 147827.0,
+        "step": 1,
+        "description": "Observed range: 25055.00 to 147827.00"
+      },
+      {
+        "name": "Active_Days",
+        "label": "Active Days",
+        "default": 16.0,
+        "min": 5.0,
+        "max": 31.0,
+        "step": 1,
+        "description": "Observed range: 5.00 to 31.00"
+      }
+    ],
+    "cohort": {
+      "mean_grade": 68.62,
+      "median_grade": 68.66,
+      "std_grade": 8.86,
+      "min_grade": 44.73,
+      "max_grade": 90.89
+    }
+  }
+}

@@ -1,0 +1,31 @@
+1. Install Dependencies
+
+Before running the scripts, make sure your Python environment has the necessary libraries. Open your terminal in the root folder of your project and run:
+Bash
+
+pip install pandas scikit-learn joblib fastapi uvicorn
+
+2. The 3-Step Launch Sequence
+
+Your project is designed to be run in three distinct phases using the .bat or .ps1 scripts in your run/ folder. Assuming you are on Windows (based on the .bat files), run these from your terminal at the project root:
+
+Step 1: Run the Pipeline
+You must run this first because the backend API relies on the model and JSON file it generates.
+
+    Command: .\run\run_pipeline.bat
+
+    What it does: This executes backend/run_prediction_pipeline.py. It will read your lms.csv, train the Random Forest model, and populate the outputs/backend/ folder with rf_pipeline.joblib and dashboard.json.
+
+Step 2: Start the Backend Server
+Leave the first terminal alone (if it didn't close) and open a new terminal window.
+
+    Command: .\run\run_backend.bat
+
+    What it does: This spins up the FastAPI server via Uvicorn. It will load the .joblib model and .json schema you just generated. It usually runs on http://localhost:8000.
+
+Step 3: Launch the Frontend
+Open a third terminal window.
+
+    Command: .\run\run_frontend.bat
+
+    What it does: This likely starts a simple local web server (like Python's http.server) to serve your frontend/index.html and connect to your running backend API.
